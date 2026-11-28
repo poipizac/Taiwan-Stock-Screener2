@@ -1,17 +1,39 @@
 {
-    "scan_date": "2026-11-22",
-    "data_date": "2026-11-22",
+    "scan_date": "2026-11-28",
+    "data_date": "2026-11-28",
     "empty_today": false,
     "data": [
         {
-            "ticker": "7788.TW",
-            "stock_id": "7788",
-            "name": "松川精密",
-            "price": 180.5,
-            "volume": 6789698,
-            "avg_vol_5d": 1954645.0,
-            "yoy": "78.8%",
-            "投信近3日買賣超(張)": 2810.0,
+            "ticker": "1560.TW",
+            "stock_id": "1560",
+            "name": "中砂",
+            "price": 655.0,
+            "volume": 4687382,
+            "avg_vol_5d": 1891862.0,
+            "yoy": "28.8%",
+            "投信近3日買賣超(張)": 2620.0,
+            "consecutive_days": 1
+        },
+        {
+            "ticker": "2316.TW",
+            "stock_id": "2316",
+            "name": "楠梓電",
+            "price": 122.5,
+            "volume": 7695208,
+            "avg_vol_5d": 2723944.0,
+            "yoy": "50.9%",
+            "投信近3日買賣超(張)": 1927.0,
+            "consecutive_days": 1
+        },
+        {
+            "ticker": "3105.TWO",
+            "stock_id": "3105",
+            "name": "穩懋",
+            "price": 444.5,
+            "volume": 53554012,
+            "avg_vol_5d": 18401040.0,
+            "yoy": "30.6%",
+            "投信近3日買賣超(張)": 789.9,
             "consecutive_days": 1
         }
     ]
