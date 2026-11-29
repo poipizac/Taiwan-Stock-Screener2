@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-11-28",
-    "data_date": "2026-11-28",
+    "scan_date": "2026-11-29",
+    "data_date": "2026-11-29",
     "empty_today": false,
     "data": [
         {
@@ -15,7 +15,7 @@
             "yoy": -40.2,
             "mom": 2.18,
             "industry": "建材營造業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "5903.TWO",
@@ -29,7 +29,7 @@
             "yoy": 3.7,
             "mom": 2.71,
             "industry": "居家生活",
-            "consecutive_days": 4
+            "consecutive_days": 5
         }
     ]
 }
