@@ -1,8 +1,36 @@
 {
-    "scan_date": "2026-11-29",
-    "data_date": "2026-11-29",
+    "scan_date": "2026-12-01",
+    "data_date": "2026-12-01",
     "empty_today": false,
     "data": [
+        {
+            "ticker": "1341.TW",
+            "name": "富林-KY",
+            "close": 62.2,
+            "sma200": 57.93,
+            "high120": 62.2,
+            "ratio": 1.04,
+            "pb": 2.54,
+            "eps": 4.91,
+            "yoy": 11.0,
+            "mom": 6.14,
+            "industry": "塑膠工業",
+            "consecutive_days": 1
+        },
+        {
+            "ticker": "2618.TW",
+            "name": "長榮航",
+            "close": 49.95,
+            "sma200": 38.95,
+            "high120": 49.95,
+            "ratio": 1.2,
+            "pb": 1.83,
+            "eps": 4.88,
+            "yoy": 26.0,
+            "mom": 16.98,
+            "industry": "航運業",
+            "consecutive_days": 1
+        },
         {
             "ticker": "5523.TWO",
             "name": "豐謙",
@@ -15,21 +43,49 @@
             "yoy": -40.2,
             "mom": 2.18,
             "industry": "建材營造業",
-            "consecutive_days": 3
+            "consecutive_days": 4
         },
         {
             "ticker": "5903.TWO",
             "name": "全家",
-            "close": 189.5,
-            "sma200": 184.2,
-            "high120": 189.5,
-            "ratio": 1.01,
-            "pb": 4.55,
+            "close": 190.0,
+            "sma200": 184.23,
+            "high120": 190.0,
+            "ratio": 1.02,
+            "pb": 4.56,
             "eps": 8.11,
             "yoy": 3.7,
-            "mom": 2.71,
+            "mom": 2.98,
             "industry": "居家生活",
-            "consecutive_days": 5
+            "consecutive_days": 6
+        },
+        {
+            "ticker": "6199.TWO",
+            "name": "天品",
+            "close": 174.0,
+            "sma200": 111.68,
+            "high120": 174.0,
+            "ratio": 1.54,
+            "pb": 6.49,
+            "eps": 10.75,
+            "yoy": 193.2,
+            "mom": 8.41,
+            "industry": "其他業",
+            "consecutive_days": 1
+        },
+        {
+            "ticker": "9931.TW",
+            "name": "欣高",
+            "close": 35.05,
+            "sma200": 34.13,
+            "high120": 35.05,
+            "ratio": 1.01,
+            "pb": 1.02,
+            "eps": 2.92,
+            "yoy": 21.3,
+            "mom": 3.09,
+            "industry": "油電燃氣業",
+            "consecutive_days": 1
         }
     ]
 }
