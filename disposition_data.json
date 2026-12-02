@@ -1,87 +1,57 @@
 {
-    "scan_date": "2026-12-01",
-    "data_date": "2026-12-01",
+    "scan_date": "2026-12-02",
+    "data_date": "2026-12-02",
     "error_msg": "",
     "data": [
         {
             "ticker": "5013.TWO",
             "name": "強新",
             "end_date": "115/12/04",
-            "close": 45.0,
-            "pb": 1.45,
+            "close": 49.2,
+            "pb": 1.58,
             "yoy": 26.5,
-            "mom": -18.33,
+            "mom": 9.33,
             "industry": "鋼鐵工業"
         },
         {
             "ticker": "3259.TWO",
             "name": "鑫創",
             "end_date": "115/12/03",
-            "close": 5.39,
-            "pb": 1.51,
+            "close": 6.5,
+            "pb": 1.82,
             "yoy": -21.8,
-            "mom": -46.63,
+            "mom": 20.59,
             "industry": "半導體業"
         },
         {
             "ticker": "7856.TWO",
             "name": "漢測(../../mainboard/listed/company-detail.html?code=7856)",
             "end_date": "115/12/03",
-            "close": 1605.0,
-            "pb": 1.85,
+            "close": 1880.0,
+            "pb": 2.17,
             "yoy": 154.2,
-            "mom": -50.54,
+            "mom": 17.13,
             "industry": "未知"
         },
         {
             "ticker": "4577.TWO",
             "name": "達航科技",
             "end_date": "115/12/02",
-            "close": 70.9,
-            "pb": 3.79,
+            "close": 85.6,
+            "pb": 4.57,
             "yoy": 38.5,
-            "mom": -44.39,
+            "mom": 20.73,
             "industry": "其他電子業"
         },
         {
             "ticker": "6697.TWO",
             "name": "東捷資訊",
             "end_date": "115/12/02",
-            "close": 54.0,
-            "pb": 2.38,
+            "close": 60.1,
+            "pb": 2.65,
             "yoy": 4.1,
-            "mom": -0.55,
+            "mom": 11.3,
             "industry": "資訊服務業"
-        },
-        {
-            "ticker": "3287.TWO",
-            "name": "廣寰科",
-            "end_date": "115/12/01",
-            "close": 42.45,
-            "pb": 2.2,
-            "yoy": 15.2,
-            "mom": -27.81,
-            "industry": "電腦及週邊設備業"
-        },
-        {
-            "ticker": "3693.TWO",
-            "name": "營邦",
-            "end_date": "115/12/01",
-            "close": 500.0,
-            "pb": 3.74,
-            "yoy": 151.4,
-            "mom": -18.96,
-            "industry": "電腦及週邊設備業"
-        },
-        {
-            "ticker": "4716.TWO",
-            "name": "大立",
-            "end_date": "115/12/01",
-            "close": 13.0,
-            "pb": 1.1,
-            "yoy": 10.2,
-            "mom": -31.58,
-            "industry": "化學工業"
         }
     ]
 }
