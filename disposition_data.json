@@ -1,57 +1,57 @@
 {
-    "scan_date": "2026-12-02",
-    "data_date": "2026-12-02",
+    "scan_date": "2026-12-03",
+    "data_date": "2026-12-03",
     "error_msg": "",
     "data": [
+        {
+            "ticker": "7717.TWO",
+            "name": "萊德光電-KY",
+            "end_date": "115/12/10",
+            "close": 700.0,
+            "pb": 15.7,
+            "yoy": 65.4,
+            "mom": 14.57,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "3691.TWO",
+            "name": "碩禾",
+            "end_date": "115/12/09",
+            "close": 135.5,
+            "pb": 2.05,
+            "yoy": 69.4,
+            "mom": 8.4,
+            "industry": "光電業"
+        },
         {
             "ticker": "5013.TWO",
             "name": "強新",
             "end_date": "115/12/04",
-            "close": 49.2,
-            "pb": 1.58,
+            "close": 50.6,
+            "pb": 1.63,
             "yoy": 26.5,
-            "mom": 9.33,
+            "mom": 12.44,
             "industry": "鋼鐵工業"
         },
         {
             "ticker": "3259.TWO",
             "name": "鑫創",
             "end_date": "115/12/03",
-            "close": 6.5,
-            "pb": 1.82,
+            "close": 6.55,
+            "pb": 1.83,
             "yoy": -21.8,
-            "mom": 20.59,
+            "mom": 21.52,
             "industry": "半導體業"
         },
         {
             "ticker": "7856.TWO",
             "name": "漢測(../../mainboard/listed/company-detail.html?code=7856)",
             "end_date": "115/12/03",
-            "close": 1880.0,
-            "pb": 2.17,
+            "close": 1980.0,
+            "pb": 2.7,
             "yoy": 154.2,
-            "mom": 17.13,
+            "mom": 23.36,
             "industry": "未知"
-        },
-        {
-            "ticker": "4577.TWO",
-            "name": "達航科技",
-            "end_date": "115/12/02",
-            "close": 85.6,
-            "pb": 4.57,
-            "yoy": 38.5,
-            "mom": 20.73,
-            "industry": "其他電子業"
-        },
-        {
-            "ticker": "6697.TWO",
-            "name": "東捷資訊",
-            "end_date": "115/12/02",
-            "close": 60.1,
-            "pb": 2.65,
-            "yoy": 4.1,
-            "mom": 11.3,
-            "industry": "資訊服務業"
         }
     ]
 }
