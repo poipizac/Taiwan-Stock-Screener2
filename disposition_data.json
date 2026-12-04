@@ -1,16 +1,36 @@
 {
-    "scan_date": "2026-12-03",
-    "data_date": "2026-12-03",
+    "scan_date": "2026-12-04",
+    "data_date": "2026-12-04",
     "error_msg": "",
     "data": [
+        {
+            "ticker": "3441.TWO",
+            "name": "聯一光",
+            "end_date": "115/12/15",
+            "close": 172.0,
+            "pb": 7.53,
+            "yoy": 7.3,
+            "mom": -2.71,
+            "industry": "光電業"
+        },
+        {
+            "ticker": "6870.TWO",
+            "name": "騰雲",
+            "end_date": "115/12/11",
+            "close": 659.0,
+            "pb": 11.97,
+            "yoy": 25.7,
+            "mom": 23.56,
+            "industry": "數位雲端"
+        },
         {
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/10",
             "close": 700.0,
-            "pb": 15.7,
+            "pb": 14.92,
             "yoy": 65.4,
-            "mom": 14.57,
+            "mom": 8.84,
             "industry": "通信網路業"
         },
         {
@@ -18,9 +38,9 @@
             "name": "碩禾",
             "end_date": "115/12/09",
             "close": 135.5,
-            "pb": 2.05,
+            "pb": 1.99,
             "yoy": 69.4,
-            "mom": 8.4,
+            "mom": 5.2,
             "industry": "光電業"
         },
         {
@@ -28,30 +48,10 @@
             "name": "強新",
             "end_date": "115/12/04",
             "close": 50.6,
-            "pb": 1.63,
+            "pb": 1.46,
             "yoy": 26.5,
-            "mom": 12.44,
+            "mom": 1.22,
             "industry": "鋼鐵工業"
-        },
-        {
-            "ticker": "3259.TWO",
-            "name": "鑫創",
-            "end_date": "115/12/03",
-            "close": 6.55,
-            "pb": 1.83,
-            "yoy": -21.8,
-            "mom": 21.52,
-            "industry": "半導體業"
-        },
-        {
-            "ticker": "7856.TWO",
-            "name": "漢測(../../mainboard/listed/company-detail.html?code=7856)",
-            "end_date": "115/12/03",
-            "close": 1980.0,
-            "pb": 2.7,
-            "yoy": 154.2,
-            "mom": 23.36,
-            "industry": "未知"
         }
     ]
 }
