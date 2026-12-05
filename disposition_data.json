@@ -1,13 +1,13 @@
 {
-    "scan_date": "2026-12-04",
-    "data_date": "2026-12-04",
+    "scan_date": "2026-12-05",
+    "data_date": "2026-12-05",
     "error_msg": "",
     "data": [
         {
             "ticker": "3441.TWO",
             "name": "聯一光",
             "end_date": "115/12/15",
-            "close": 172.0,
+            "close": 161.5,
             "pb": 7.53,
             "yoy": 7.3,
             "mom": -2.71,
@@ -17,7 +17,7 @@
             "ticker": "6870.TWO",
             "name": "騰雲",
             "end_date": "115/12/11",
-            "close": 659.0,
+            "close": 624.0,
             "pb": 11.97,
             "yoy": 25.7,
             "mom": 23.56,
@@ -27,7 +27,7 @@
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/10",
-            "close": 700.0,
+            "close": 665.0,
             "pb": 14.92,
             "yoy": 65.4,
             "mom": 8.84,
@@ -37,21 +37,11 @@
             "ticker": "3691.TWO",
             "name": "碩禾",
             "end_date": "115/12/09",
-            "close": 135.5,
+            "close": 131.5,
             "pb": 1.99,
             "yoy": 69.4,
             "mom": 5.2,
             "industry": "光電業"
-        },
-        {
-            "ticker": "5013.TWO",
-            "name": "強新",
-            "end_date": "115/12/04",
-            "close": 50.6,
-            "pb": 1.46,
-            "yoy": 26.5,
-            "mom": 1.22,
-            "industry": "鋼鐵工業"
         }
     ]
 }
