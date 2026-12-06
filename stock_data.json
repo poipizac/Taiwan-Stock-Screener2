@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-05",
-    "data_date": "2026-12-05",
+    "scan_date": "2026-12-06",
+    "data_date": "2026-12-06",
     "empty_today": false,
     "data": [
         {
@@ -15,7 +15,7 @@
             "yoy": 47.3,
             "mom": 23.17,
             "industry": "資訊服務業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "5523.TWO",
@@ -29,7 +29,7 @@
             "yoy": -40.2,
             "mom": 0.66,
             "industry": "建材營造業",
-            "consecutive_days": 8
+            "consecutive_days": 9
         },
         {
             "ticker": "6416.TW",
@@ -43,7 +43,7 @@
             "yoy": 76.6,
             "mom": 26.42,
             "industry": "通信網路業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "6590.TWO",
@@ -57,7 +57,7 @@
             "yoy": 16.9,
             "mom": 25.0,
             "industry": "資訊服務業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "6614.TW",
@@ -71,7 +71,7 @@
             "yoy": -4.6,
             "mom": 23.87,
             "industry": "數位雲端",
-            "consecutive_days": 3
+            "consecutive_days": 4
         },
         {
             "ticker": "6690.TWO",
@@ -85,21 +85,7 @@
             "yoy": 8.6,
             "mom": 35.51,
             "industry": "數位雲端",
-            "consecutive_days": 3
-        },
-        {
-            "ticker": "7767.TWO",
-            "name": "仁大資訊",
-            "close": 74.8,
-            "sma200": 44.99,
-            "high120": 74.8,
-            "ratio": 1.35,
-            "pb": 2.41,
-            "eps": 4.74,
-            "yoy": 63.5,
-            "mom": 26.78,
-            "industry": "資訊服務業",
-            "consecutive_days": 1
+            "consecutive_days": 4
         },
         {
             "ticker": "7765.TW",
@@ -113,7 +99,21 @@
             "yoy": 14.6,
             "mom": 31.66,
             "industry": "數位雲端",
-            "consecutive_days": 3
+            "consecutive_days": 4
+        },
+        {
+            "ticker": "7767.TWO",
+            "name": "仁大資訊",
+            "close": 74.8,
+            "sma200": 44.99,
+            "high120": 74.8,
+            "ratio": 1.35,
+            "pb": 2.41,
+            "eps": 4.74,
+            "yoy": 63.5,
+            "mom": 26.78,
+            "industry": "資訊服務業",
+            "consecutive_days": 2
         },
         {
             "ticker": "8466.TW",
@@ -127,7 +127,7 @@
             "yoy": -13.9,
             "mom": 34.84,
             "industry": "其他業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         }
     ]
 }
