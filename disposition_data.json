@@ -1,46 +1,46 @@
 {
-    "scan_date": "2026-12-06",
-    "data_date": "2026-12-06",
+    "scan_date": "2026-12-08",
+    "data_date": "2026-12-08",
     "error_msg": "",
     "data": [
         {
             "ticker": "3441.TWO",
             "name": "聯一光",
             "end_date": "115/12/15",
-            "close": 161.5,
-            "pb": 7.53,
+            "close": 148.5,
+            "pb": 6.93,
             "yoy": 7.3,
-            "mom": -2.71,
+            "mom": -10.54,
             "industry": "光電業"
         },
         {
             "ticker": "6870.TWO",
             "name": "騰雲",
             "end_date": "115/12/11",
-            "close": 624.0,
-            "pb": 11.97,
+            "close": 652.0,
+            "pb": 12.5,
             "yoy": 25.7,
-            "mom": 23.56,
+            "mom": 29.11,
             "industry": "數位雲端"
         },
         {
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/10",
-            "close": 665.0,
-            "pb": 14.92,
+            "close": 660.0,
+            "pb": 14.8,
             "yoy": 65.4,
-            "mom": 8.84,
+            "mom": 8.02,
             "industry": "通信網路業"
         },
         {
             "ticker": "3691.TWO",
             "name": "碩禾",
             "end_date": "115/12/09",
-            "close": 131.5,
-            "pb": 1.99,
+            "close": 127.0,
+            "pb": 1.92,
             "yoy": 69.4,
-            "mom": 5.2,
+            "mom": 1.6,
             "industry": "光電業"
         }
     ]
