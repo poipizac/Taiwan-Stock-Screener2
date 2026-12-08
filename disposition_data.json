@@ -4,43 +4,73 @@
     "error_msg": "",
     "data": [
         {
+            "ticker": "3529.TWO",
+            "name": "力旺",
+            "end_date": "115/12/15",
+            "close": 2950.0,
+            "pb": 53.38,
+            "yoy": 27.1,
+            "mom": 43.9,
+            "industry": "半導體業"
+        },
+        {
+            "ticker": "4577.TWO",
+            "name": "達航科技",
+            "end_date": "115/12/15",
+            "close": 94.0,
+            "pb": 5.02,
+            "yoy": 38.5,
+            "mom": 32.58,
+            "industry": "其他電子業"
+        },
+        {
+            "ticker": "6690.TWO",
+            "name": "安碁資訊",
+            "end_date": "115/12/15",
+            "close": 295.0,
+            "pb": 2.84,
+            "yoy": 8.6,
+            "mom": 42.51,
+            "industry": "數位雲端"
+        },
+        {
             "ticker": "3441.TWO",
             "name": "聯一光",
             "end_date": "115/12/15",
-            "close": 148.5,
-            "pb": 6.93,
+            "close": 154.5,
+            "pb": 7.21,
             "yoy": 7.3,
-            "mom": -10.54,
+            "mom": -6.93,
             "industry": "光電業"
         },
         {
             "ticker": "6870.TWO",
             "name": "騰雲",
             "end_date": "115/12/11",
-            "close": 652.0,
-            "pb": 12.5,
+            "close": 647.0,
+            "pb": 12.41,
             "yoy": 25.7,
-            "mom": 29.11,
+            "mom": 28.12,
             "industry": "數位雲端"
         },
         {
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/10",
-            "close": 660.0,
-            "pb": 14.8,
+            "close": 695.0,
+            "pb": 15.59,
             "yoy": 65.4,
-            "mom": 8.02,
+            "mom": 13.75,
             "industry": "通信網路業"
         },
         {
             "ticker": "3691.TWO",
             "name": "碩禾",
             "end_date": "115/12/09",
-            "close": 127.0,
-            "pb": 1.92,
+            "close": 130.0,
+            "pb": 1.96,
             "yoy": 69.4,
-            "mom": 1.6,
+            "mom": 4.0,
             "industry": "光電業"
         }
     ]
