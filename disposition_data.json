@@ -1,77 +1,107 @@
 {
-    "scan_date": "2026-12-08",
-    "data_date": "2026-12-08",
+    "scan_date": "2026-12-10",
+    "data_date": "2026-12-10",
     "error_msg": "",
     "data": [
+        {
+            "ticker": "5490.TWO",
+            "name": "同亨",
+            "end_date": "115/12/18",
+            "close": 39.05,
+            "pb": 2.59,
+            "yoy": 5.8,
+            "mom": 48.48,
+            "industry": "電腦及週邊設備業"
+        },
+        {
+            "ticker": "6245.TWO",
+            "name": "立端",
+            "end_date": "115/12/18",
+            "close": 114.0,
+            "pb": 2.69,
+            "yoy": 42.4,
+            "mom": 52.82,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "6590.TWO",
+            "name": "普鴻",
+            "end_date": "115/12/16",
+            "close": 153.0,
+            "pb": 5.94,
+            "yoy": 16.9,
+            "mom": 80.42,
+            "industry": "資訊服務業"
+        },
+        {
+            "ticker": "6865.TWO",
+            "name": "偉康科技",
+            "end_date": "115/12/16",
+            "close": 42.45,
+            "pb": 0,
+            "yoy": 0.0,
+            "mom": 50.53,
+            "industry": "數位雲端"
+        },
         {
             "ticker": "3529.TWO",
             "name": "力旺",
             "end_date": "115/12/15",
-            "close": 2950.0,
-            "pb": 53.38,
+            "close": 3175.0,
+            "pb": 57.45,
             "yoy": 27.1,
-            "mom": 43.9,
+            "mom": 54.88,
             "industry": "半導體業"
         },
         {
             "ticker": "4577.TWO",
             "name": "達航科技",
             "end_date": "115/12/15",
-            "close": 94.0,
-            "pb": 5.02,
+            "close": 102.5,
+            "pb": 5.47,
             "yoy": 38.5,
-            "mom": 32.58,
+            "mom": 44.57,
             "industry": "其他電子業"
         },
         {
             "ticker": "6690.TWO",
             "name": "安碁資訊",
             "end_date": "115/12/15",
-            "close": 295.0,
-            "pb": 2.84,
+            "close": 304.0,
+            "pb": 2.93,
             "yoy": 8.6,
-            "mom": 42.51,
+            "mom": 46.86,
             "industry": "數位雲端"
         },
         {
             "ticker": "3441.TWO",
             "name": "聯一光",
             "end_date": "115/12/15",
-            "close": 154.5,
-            "pb": 7.21,
+            "close": 152.0,
+            "pb": 7.09,
             "yoy": 7.3,
-            "mom": -6.93,
+            "mom": -8.43,
             "industry": "光電業"
         },
         {
             "ticker": "6870.TWO",
             "name": "騰雲",
             "end_date": "115/12/11",
-            "close": 647.0,
-            "pb": 12.41,
+            "close": 670.0,
+            "pb": 12.85,
             "yoy": 25.7,
-            "mom": 28.12,
+            "mom": 32.67,
             "industry": "數位雲端"
         },
         {
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/10",
-            "close": 695.0,
-            "pb": 15.59,
+            "close": 700.0,
+            "pb": 15.7,
             "yoy": 65.4,
-            "mom": 13.75,
+            "mom": 14.57,
             "industry": "通信網路業"
-        },
-        {
-            "ticker": "3691.TWO",
-            "name": "碩禾",
-            "end_date": "115/12/09",
-            "close": 130.0,
-            "pb": 1.96,
-            "yoy": 69.4,
-            "mom": 4.0,
-            "industry": "光電業"
         }
     ]
 }
