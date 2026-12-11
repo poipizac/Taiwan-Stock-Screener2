@@ -1,63 +1,21 @@
 {
-    "scan_date": "2026-12-10",
-    "data_date": "2026-12-10",
+    "scan_date": "2026-12-11",
+    "data_date": "2026-12-11",
     "empty_today": false,
     "data": [
         {
-            "ticker": "2321.TW",
-            "name": "東訊",
-            "close": 34.4,
-            "sma200": 26.88,
-            "high120": 34.4,
-            "ratio": 1.14,
-            "pb": 2.88,
-            "eps": 0.68,
-            "yoy": 4.8,
-            "mom": 12.79,
-            "industry": "通信網路業",
-            "consecutive_days": 1
-        },
-        {
-            "ticker": "2597.TW",
-            "name": "潤弘",
-            "close": 204.5,
-            "sma200": 164.56,
-            "high120": 204.5,
-            "ratio": 1.21,
-            "pb": 7.14,
-            "eps": 11.91,
-            "yoy": 11.7,
-            "mom": 6.51,
-            "industry": "建材營造業",
-            "consecutive_days": 1
-        },
-        {
-            "ticker": "6199.TWO",
-            "name": "天品",
-            "close": 182.5,
-            "sma200": 114.92,
-            "high120": 182.5,
-            "ratio": 1.54,
-            "pb": 6.81,
-            "eps": 10.75,
-            "yoy": 193.2,
-            "mom": 4.89,
-            "industry": "其他業",
-            "consecutive_days": 2
-        },
-        {
             "ticker": "6590.TWO",
             "name": "普鴻",
-            "close": 147.0,
-            "sma200": 64.91,
-            "high120": 147.0,
-            "ratio": 1.68,
-            "pb": 5.7,
-            "eps": 5.4,
+            "close": 169.5,
+            "sma200": 65.49,
+            "high120": 169.5,
+            "ratio": 1.81,
+            "pb": 6.58,
+            "eps": 4.92,
             "yoy": 16.9,
-            "mom": 73.35,
+            "mom": 99.88,
             "industry": "資訊服務業",
-            "consecutive_days": 4
+            "consecutive_days": 5
         }
     ]
 }
