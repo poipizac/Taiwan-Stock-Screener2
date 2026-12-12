@@ -1,17 +1,17 @@
 {
-    "scan_date": "2026-12-08",
-    "data_date": "2026-12-08",
+    "scan_date": "2026-12-12",
+    "data_date": "2026-12-12",
     "empty_today": false,
     "data": [
         {
-            "ticker": "3529.TWO",
-            "stock_id": "3529",
-            "name": "力旺",
-            "price": 2950.0,
-            "volume": 5491557,
-            "avg_vol_5d": 801785.0,
-            "yoy": "27.1%",
-            "投信近3日買賣超(張)": 784.0,
+            "ticker": "2374.TW",
+            "stock_id": "2374",
+            "name": "佳能",
+            "price": 51.5,
+            "volume": 20452452,
+            "avg_vol_5d": 8984607.0,
+            "yoy": "34.5%",
+            "投信近3日買賣超(張)": 3.0,
             "consecutive_days": 1
         }
     ]
