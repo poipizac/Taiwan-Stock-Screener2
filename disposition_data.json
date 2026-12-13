@@ -1,6 +1,97 @@
 {
-    "scan_date": "2026-12-12",
-    "data_date": "2026-12-12",
-    "error_msg": "TWSE Error: Expecting value: line 1 column 1 (char 0) | TPEx HTTP 403",
-    "data": []
+    "scan_date": "2026-12-13",
+    "data_date": "2026-12-13",
+    "error_msg": "",
+    "data": [
+        {
+            "ticker": "3529.TWO",
+            "name": "力旺",
+            "end_date": "115/12/18",
+            "close": 3095.0,
+            "pb": 56.0,
+            "yoy": 27.1,
+            "mom": 50.98,
+            "industry": "半導體業"
+        },
+        {
+            "ticker": "8155.TWO",
+            "name": "博智",
+            "end_date": "115/12/17",
+            "close": 156.5,
+            "pb": 1.95,
+            "yoy": 38.6,
+            "mom": -31.51,
+            "industry": "電子零組件業"
+        },
+        {
+            "ticker": "5490.TWO",
+            "name": "同亨",
+            "end_date": "115/12/18",
+            "close": 42.1,
+            "pb": 2.79,
+            "yoy": 5.8,
+            "mom": 60.08,
+            "industry": "電腦及週邊設備業"
+        },
+        {
+            "ticker": "6245.TWO",
+            "name": "立端",
+            "end_date": "115/12/18",
+            "close": 111.5,
+            "pb": 2.64,
+            "yoy": 42.4,
+            "mom": 49.46,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "6590.TWO",
+            "name": "普鴻",
+            "end_date": "115/12/16",
+            "close": 169.5,
+            "pb": 6.58,
+            "yoy": 16.9,
+            "mom": 99.88,
+            "industry": "資訊服務業"
+        },
+        {
+            "ticker": "6865.TWO",
+            "name": "偉康科技",
+            "end_date": "115/12/16",
+            "close": 46.5,
+            "pb": 0,
+            "yoy": 0.0,
+            "mom": 64.89,
+            "industry": "數位雲端"
+        },
+        {
+            "ticker": "4577.TWO",
+            "name": "達航科技",
+            "end_date": "115/12/15",
+            "close": 93.6,
+            "pb": 4.98,
+            "yoy": 38.5,
+            "mom": 32.02,
+            "industry": "其他電子業"
+        },
+        {
+            "ticker": "6690.TWO",
+            "name": "安碁資訊",
+            "end_date": "115/12/15",
+            "close": 298.0,
+            "pb": 2.87,
+            "yoy": 8.6,
+            "mom": 43.96,
+            "industry": "數位雲端"
+        },
+        {
+            "ticker": "3441.TWO",
+            "name": "聯一光",
+            "end_date": "115/12/15",
+            "close": 133.0,
+            "pb": 6.2,
+            "yoy": 7.3,
+            "mom": -19.88,
+            "industry": "光電業"
+        }
+    ]
 }
