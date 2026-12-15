@@ -1,18 +1,29 @@
 {
-    "scan_date": "2026-12-13",
-    "data_date": "2026-12-13",
+    "scan_date": "2026-12-15",
+    "data_date": "2026-12-15",
     "empty_today": false,
     "data": [
         {
-            "ticker": "2374.TW",
-            "stock_id": "2374",
-            "name": "佳能",
-            "price": 51.5,
-            "volume": 20452452,
-            "avg_vol_5d": 8984607.0,
-            "yoy": "34.5%",
-            "投信近3日買賣超(張)": 3.0,
-            "consecutive_days": 2
+            "ticker": "2347.TW",
+            "stock_id": "2347",
+            "name": "聯強",
+            "price": 72.0,
+            "volume": 7308628,
+            "avg_vol_5d": 3249823.0,
+            "yoy": "136.1%",
+            "投信近3日買賣超(張)": 3565.2,
+            "consecutive_days": 1
+        },
+        {
+            "ticker": "3704.TW",
+            "stock_id": "3704",
+            "name": "合勤控",
+            "price": 43.2,
+            "volume": 42015196,
+            "avg_vol_5d": 19032961.0,
+            "yoy": "20.8%",
+            "投信近3日買賣超(張)": 1.0,
+            "consecutive_days": 1
         }
     ]
 }
