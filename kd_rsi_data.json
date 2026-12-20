@@ -1,50 +1,5 @@
 [
     {
-        "ticker": "1104.TW",
-        "stock_id": "1104",
-        "name": "環泥",
-        "close": 25.65,
-        "weekly_k": 34.88,
-        "weekly_d": 30.61,
-        "daily_rsi": 53.57
-    },
-    {
-        "ticker": "1215.TW",
-        "stock_id": "1215",
-        "name": "卜蜂",
-        "close": 105.0,
-        "weekly_k": 37.31,
-        "weekly_d": 32.13,
-        "daily_rsi": 55.71
-    },
-    {
-        "ticker": "1319.TW",
-        "stock_id": "1319",
-        "name": "東陽",
-        "close": 73.4,
-        "weekly_k": 32.98,
-        "weekly_d": 27.96,
-        "daily_rsi": 58.79
-    },
-    {
-        "ticker": "1321.TW",
-        "stock_id": "1321",
-        "name": "大洋",
-        "close": 33.1,
-        "weekly_k": 36.83,
-        "weekly_d": 34.35,
-        "daily_rsi": 54.99
-    },
-    {
-        "ticker": "1323.TW",
-        "stock_id": "1323",
-        "name": "永裕",
-        "close": 22.85,
-        "weekly_k": 58.04,
-        "weekly_d": 55.38,
-        "daily_rsi": 63.89
-    },
-    {
         "ticker": "1449.TW",
         "stock_id": "1449",
         "name": "佳和",
@@ -207,15 +162,6 @@
         "daily_rsi": 53.69
     },
     {
-        "ticker": "2731.TW",
-        "stock_id": "2731",
-        "name": "雄獅",
-        "close": 132.5,
-        "weekly_k": 35.08,
-        "weekly_d": 34.56,
-        "daily_rsi": 52.75
-    },
-    {
         "ticker": "2739.TW",
         "stock_id": "2739",
         "name": "寒舍",
@@ -223,15 +169,6 @@
         "weekly_k": 17.54,
         "weekly_d": 15.95,
         "daily_rsi": 52.94
-    },
-    {
-        "ticker": "2751.TWO",
-        "stock_id": "2751",
-        "name": "王座",
-        "close": 53.7,
-        "weekly_k": 45.86,
-        "weekly_d": 40.37,
-        "daily_rsi": 57.47
     },
     {
         "ticker": "2939.TW",
@@ -387,42 +324,6 @@
         "daily_rsi": 60.94
     },
     {
-        "ticker": "3288.TWO",
-        "stock_id": "3288",
-        "name": "點晶",
-        "close": 17.2,
-        "weekly_k": 20.34,
-        "weekly_d": 19.52,
-        "daily_rsi": 52.51
-    },
-    {
-        "ticker": "3293.TWO",
-        "stock_id": "3293",
-        "name": "鈊象",
-        "close": 817.0,
-        "weekly_k": 71.37,
-        "weekly_d": 68.15,
-        "daily_rsi": 56.76
-    },
-    {
-        "ticker": "3294.TWO",
-        "stock_id": "3294",
-        "name": "英濟",
-        "close": 24.1,
-        "weekly_k": 22.1,
-        "weekly_d": 18.56,
-        "daily_rsi": 52.04
-    },
-    {
-        "ticker": "3402.TWO",
-        "stock_id": "3402",
-        "name": "漢科",
-        "close": 108.0,
-        "weekly_k": 31.88,
-        "weekly_d": 30.12,
-        "daily_rsi": 50.39
-    },
-    {
         "ticker": "3416.TW",
         "stock_id": "3416",
         "name": "融程電",
@@ -549,42 +450,6 @@
         "daily_rsi": 61.65
     },
     {
-        "ticker": "4155.TW",
-        "stock_id": "4155",
-        "name": "訊映",
-        "close": 18.8,
-        "weekly_k": 60.94,
-        "weekly_d": 54.69,
-        "daily_rsi": 66.54
-    },
-    {
-        "ticker": "4164.TW",
-        "stock_id": "4164",
-        "name": "承業醫",
-        "close": 23.35,
-        "weekly_k": 29.65,
-        "weekly_d": 27.8,
-        "daily_rsi": 52.34
-    },
-    {
-        "ticker": "4190.TW",
-        "stock_id": "4190",
-        "name": "佐登-KY",
-        "close": 22.3,
-        "weekly_k": 23.96,
-        "weekly_d": 18.75,
-        "daily_rsi": 50.71
-    },
-    {
-        "ticker": "4304.TWO",
-        "stock_id": "4304",
-        "name": "勝昱",
-        "close": 14.1,
-        "weekly_k": 19.8,
-        "weekly_d": 17.98,
-        "daily_rsi": 52.01
-    },
-    {
         "ticker": "4430.TWO",
         "stock_id": "4430",
         "name": "耀億",
@@ -657,51 +522,6 @@
         "daily_rsi": 55.76
     },
     {
-        "ticker": "4919.TW",
-        "stock_id": "4919",
-        "name": "新唐",
-        "close": 102.5,
-        "weekly_k": 31.34,
-        "weekly_d": 28.45,
-        "daily_rsi": 51.46
-    },
-    {
-        "ticker": "4950.TWO",
-        "stock_id": "4950",
-        "name": "金耘國際",
-        "close": 15.45,
-        "weekly_k": 46.22,
-        "weekly_d": 44.67,
-        "daily_rsi": 53.65
-    },
-    {
-        "ticker": "4961.TW",
-        "stock_id": "4961",
-        "name": "天鈺",
-        "close": 182.0,
-        "weekly_k": 48.42,
-        "weekly_d": 48.2,
-        "daily_rsi": 54.6
-    },
-    {
-        "ticker": "4968.TW",
-        "stock_id": "4968",
-        "name": "立積",
-        "close": 73.8,
-        "weekly_k": 23.9,
-        "weekly_d": 22.78,
-        "daily_rsi": 51.61
-    },
-    {
-        "ticker": "4994.TW",
-        "stock_id": "4994",
-        "name": "傳奇",
-        "close": 80.2,
-        "weekly_k": 34.2,
-        "weekly_d": 31.11,
-        "daily_rsi": 51.84
-    },
-    {
         "ticker": "5212.TWO",
         "stock_id": "5212",
         "name": "凌網",
@@ -709,15 +529,6 @@
         "weekly_k": 48.35,
         "weekly_d": 48.04,
         "daily_rsi": 62.76
-    },
-    {
-        "ticker": "5321.TWO",
-        "stock_id": "5321",
-        "name": "美而快",
-        "close": 49.0,
-        "weekly_k": 28.52,
-        "weekly_d": 21.95,
-        "daily_rsi": 55.99
     },
     {
         "ticker": "5481.TWO",
@@ -927,15 +738,6 @@
         "daily_rsi": 57.85
     },
     {
-        "ticker": "6730.TWO",
-        "stock_id": "6730",
-        "name": "常廣",
-        "close": 31.45,
-        "weekly_k": 36.13,
-        "weekly_d": 33.6,
-        "daily_rsi": 61.3
-    },
-    {
         "ticker": "6732.TWO",
         "stock_id": "6732",
         "name": "昇佳電子",
@@ -943,24 +745,6 @@
         "weekly_k": 21.92,
         "weekly_d": 20.11,
         "daily_rsi": 53.58
-    },
-    {
-        "ticker": "6804.TWO",
-        "stock_id": "6804",
-        "name": "明係",
-        "close": 14.75,
-        "weekly_k": 18.69,
-        "weekly_d": 15.3,
-        "daily_rsi": 51.82
-    },
-    {
-        "ticker": "6834.TW",
-        "stock_id": "6834",
-        "name": "天二科技",
-        "close": 99.4,
-        "weekly_k": 28.54,
-        "weekly_d": 28.51,
-        "daily_rsi": 52.59
     },
     {
         "ticker": "6855.TWO",
@@ -1105,51 +889,6 @@
         "weekly_k": 32.66,
         "weekly_d": 30.12,
         "daily_rsi": 57.98
-    },
-    {
-        "ticker": "8935.TWO",
-        "stock_id": "8935",
-        "name": "邦泰",
-        "close": 16.3,
-        "weekly_k": 33.73,
-        "weekly_d": 29.97,
-        "daily_rsi": 56.64
-    },
-    {
-        "ticker": "8938.TWO",
-        "stock_id": "8938",
-        "name": "明安",
-        "close": 44.8,
-        "weekly_k": 25.37,
-        "weekly_d": 17.91,
-        "daily_rsi": 60.29
-    },
-    {
-        "ticker": "8996.TW",
-        "stock_id": "8996",
-        "name": "高力",
-        "close": 1360.0,
-        "weekly_k": 41.56,
-        "weekly_d": 37.81,
-        "daily_rsi": 57.56
-    },
-    {
-        "ticker": "9917.TW",
-        "stock_id": "9917",
-        "name": "中保科",
-        "close": 105.5,
-        "weekly_k": 47.94,
-        "weekly_d": 47.68,
-        "daily_rsi": 51.18
-    },
-    {
-        "ticker": "9921.TW",
-        "stock_id": "9921",
-        "name": "巨大",
-        "close": 93.3,
-        "weekly_k": 40.27,
-        "weekly_d": 25.05,
-        "daily_rsi": 68.95
     },
     {
         "ticker": "9929.TW",

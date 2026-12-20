@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-19",
-    "data_date": "2026-12-19",
+    "scan_date": "2026-12-20",
+    "data_date": "2026-12-20",
     "empty_today": false,
     "data": [
         {
@@ -15,7 +15,7 @@
             "yoy": 6.7,
             "mom": 26.85,
             "industry": "紡織纖維",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "2035.TWO",
@@ -29,7 +29,7 @@
             "yoy": -7.3,
             "mom": 11.95,
             "industry": "鋼鐵工業",
-            "consecutive_days": 4
+            "consecutive_days": 5
         },
         {
             "ticker": "2395.TW",
@@ -43,7 +43,7 @@
             "yoy": 82.5,
             "mom": 25.77,
             "industry": "電腦及週邊設備業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "2849.TW",
@@ -57,7 +57,7 @@
             "yoy": 10.8,
             "mom": 30.82,
             "industry": "金融保險業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "3147.TWO",
@@ -71,7 +71,7 @@
             "yoy": 197.4,
             "mom": 44.18,
             "industry": "資訊服務業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "4198.TWO",
@@ -85,7 +85,7 @@
             "yoy": 29.8,
             "mom": 76.89,
             "industry": "生技醫療業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "4430.TWO",
@@ -99,7 +99,7 @@
             "yoy": 25.1,
             "mom": 26.82,
             "industry": "其他業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "4571.TW",
@@ -113,7 +113,7 @@
             "yoy": 16.3,
             "mom": 25.23,
             "industry": "電機機械",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "4576.TW",
@@ -127,7 +127,7 @@
             "yoy": 76.7,
             "mom": 50.79,
             "industry": "電機機械",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "5258.TW",
@@ -141,7 +141,7 @@
             "yoy": 18.4,
             "mom": 44.42,
             "industry": "電腦及週邊設備業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "5403.TWO",
@@ -151,11 +151,11 @@
             "high120": 101.0,
             "ratio": 0.98,
             "pb": 2.81,
-            "eps": 9.18,
+            "eps": 8.37,
             "yoy": 15.4,
             "mom": 18.41,
             "industry": "資訊服務業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "6241.TWO",
@@ -169,7 +169,7 @@
             "yoy": 2.3,
             "mom": 87.71,
             "industry": "通信網路業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "6670.TW",
@@ -183,21 +183,7 @@
             "yoy": 25.5,
             "mom": 9.16,
             "industry": "運動休閒",
-            "consecutive_days": 2
-        },
-        {
-            "ticker": "8234.TWO",
-            "name": "新漢",
-            "close": 78.4,
-            "sma200": 63.24,
-            "high120": 78.4,
-            "ratio": 1.04,
-            "pb": 3.54,
-            "eps": 0.65,
-            "yoy": 67.5,
-            "mom": 64.88,
-            "industry": "電腦及週邊設備業",
-            "consecutive_days": 1
+            "consecutive_days": 3
         },
         {
             "ticker": "8272.TWO",
@@ -211,6 +197,20 @@
             "yoy": 0.0,
             "mom": 102.19,
             "industry": "資訊服務業",
+            "consecutive_days": 3
+        },
+        {
+            "ticker": "8234.TWO",
+            "name": "新漢",
+            "close": 78.4,
+            "sma200": 63.24,
+            "high120": 78.4,
+            "ratio": 1.04,
+            "pb": 3.54,
+            "eps": 0.65,
+            "yoy": 67.5,
+            "mom": 64.88,
+            "industry": "電腦及週邊設備業",
             "consecutive_days": 2
         }
     ]
