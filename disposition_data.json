@@ -1,6 +1,97 @@
 {
-    "scan_date": "2026-12-23",
-    "data_date": "2026-12-23",
-    "error_msg": "TWSE Error: Expecting value: line 1 column 1 (char 0) | TPEx Error: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=20)",
-    "data": []
+    "scan_date": "2026-12-24",
+    "data_date": "2026-12-24",
+    "error_msg": "",
+    "data": [
+        {
+            "ticker": "3259.TWO",
+            "name": "鑫創",
+            "end_date": "115/12/31",
+            "close": 11.05,
+            "pb": 3.41,
+            "yoy": -21.8,
+            "mom": 125.42,
+            "industry": "半導體業"
+        },
+        {
+            "ticker": "7819.TWO",
+            "name": "精誠金融(../../mainboard/listed/company-detail.html?code=7819)",
+            "end_date": "115/12/31",
+            "close": 58.9,
+            "pb": 2.6,
+            "yoy": -50.8,
+            "mom": 101.67,
+            "industry": "未知"
+        },
+        {
+            "ticker": "4198.TWO",
+            "name": "欣大健康",
+            "end_date": "115/12/30",
+            "close": 107.5,
+            "pb": 14.73,
+            "yoy": 29.8,
+            "mom": 147.9,
+            "industry": "生技醫療業"
+        },
+        {
+            "ticker": "6241.TWO",
+            "name": "易通展",
+            "end_date": "115/12/30",
+            "close": 28.5,
+            "pb": 2.4,
+            "yoy": 2.3,
+            "mom": 98.98,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "6590.TWO",
+            "name": "普鴻",
+            "end_date": "115/12/29",
+            "close": 228.0,
+            "pb": 8.17,
+            "yoy": 16.9,
+            "mom": 148.23,
+            "industry": "資訊服務業"
+        },
+        {
+            "ticker": "8272.TWO",
+            "name": "全景軟體",
+            "end_date": "115/12/28",
+            "close": 220.5,
+            "pb": 0,
+            "yoy": 0.0,
+            "mom": 169.79,
+            "industry": "資訊服務業"
+        },
+        {
+            "ticker": "8932.TWO",
+            "name": "智通*",
+            "end_date": "115/12/28",
+            "close": 27.1,
+            "pb": 2.43,
+            "yoy": 18.3,
+            "mom": -45.86,
+            "industry": "其他業"
+        },
+        {
+            "ticker": "7717.TWO",
+            "name": "萊德光電-KY",
+            "end_date": "115/12/29",
+            "close": 712.0,
+            "pb": 16.04,
+            "yoy": 65.4,
+            "mom": 17.02,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "3564.TWO",
+            "name": "其陽",
+            "end_date": "115/12/28",
+            "close": 65.3,
+            "pb": 2.86,
+            "yoy": 59.6,
+            "mom": 57.46,
+            "industry": "通信網路業"
+        }
+    ]
 }
