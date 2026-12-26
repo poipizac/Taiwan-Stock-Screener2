@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-25",
-    "data_date": "2026-12-25",
+    "scan_date": "2026-12-26",
+    "data_date": "2026-12-26",
     "empty_today": false,
     "data": [
         {
@@ -12,7 +12,7 @@
             "avg_vol_5d": 1173224.0,
             "yoy": "24.5%",
             "投信近3日買賣超(張)": 4.0,
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "3023.TW",
@@ -23,7 +23,7 @@
             "avg_vol_5d": 2536975.0,
             "yoy": "28.4%",
             "投信近3日買賣超(張)": 887.0,
-            "consecutive_days": 1
+            "consecutive_days": 2
         }
     ]
 }

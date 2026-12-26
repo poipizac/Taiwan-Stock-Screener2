@@ -126,6 +126,24 @@
         "daily_rsi": 56.14
     },
     {
+        "ticker": "1604.TW",
+        "stock_id": "1604",
+        "name": "聲寶",
+        "close": 23.0,
+        "weekly_k": 35.05,
+        "weekly_d": 24.89,
+        "daily_rsi": 71.67
+    },
+    {
+        "ticker": "1615.TW",
+        "stock_id": "1615",
+        "name": "大山",
+        "close": 41.6,
+        "weekly_k": 19.83,
+        "weekly_d": 19.12,
+        "daily_rsi": 52.73
+    },
+    {
         "ticker": "1762.TW",
         "stock_id": "1762",
         "name": "中化生",
@@ -315,6 +333,42 @@
         "daily_rsi": 50.73
     },
     {
+        "ticker": "2753.TW",
+        "stock_id": "2753",
+        "name": "八方雲集",
+        "close": 170.0,
+        "weekly_k": 46.0,
+        "weekly_d": 44.46,
+        "daily_rsi": 51.27
+    },
+    {
+        "ticker": "2762.TW",
+        "stock_id": "2762",
+        "name": "世界健身-KY",
+        "close": 75.4,
+        "weekly_k": 29.71,
+        "weekly_d": 25.66,
+        "daily_rsi": 54.75
+    },
+    {
+        "ticker": "2852.TW",
+        "stock_id": "2852",
+        "name": "第一保",
+        "close": 28.1,
+        "weekly_k": 54.19,
+        "weekly_d": 52.68,
+        "daily_rsi": 54.83
+    },
+    {
+        "ticker": "2855.TW",
+        "stock_id": "2855",
+        "name": "統一證",
+        "close": 48.55,
+        "weekly_k": 40.74,
+        "weekly_d": 39.15,
+        "daily_rsi": 51.02
+    },
+    {
         "ticker": "2924.TWO",
         "stock_id": "2924",
         "name": "宏太-KY",
@@ -450,15 +504,6 @@
         "daily_rsi": 52.58
     },
     {
-        "ticker": "4142.TW",
-        "stock_id": "4142",
-        "name": "國光生",
-        "close": 15.6,
-        "weekly_k": 18.45,
-        "weekly_d": 18.34,
-        "daily_rsi": 51.89
-    },
-    {
         "ticker": "4160.TWO",
         "stock_id": "4160",
         "name": "訊聯基因",
@@ -475,15 +520,6 @@
         "weekly_k": 28.0,
         "weekly_d": 24.18,
         "daily_rsi": 54.19
-    },
-    {
-        "ticker": "4171.TWO",
-        "stock_id": "4171",
-        "name": "瑞基",
-        "close": 14.2,
-        "weekly_k": 23.12,
-        "weekly_d": 15.51,
-        "daily_rsi": 62.68
     },
     {
         "ticker": "4417.TWO",
@@ -558,15 +594,6 @@
         "daily_rsi": 50.33
     },
     {
-        "ticker": "4924.TWO",
-        "stock_id": "4924",
-        "name": "欣厚-KY",
-        "close": 16.55,
-        "weekly_k": 35.67,
-        "weekly_d": 35.38,
-        "daily_rsi": 55.36
-    },
-    {
         "ticker": "5009.TWO",
         "stock_id": "5009",
         "name": "榮剛",
@@ -594,13 +621,13 @@
         "daily_rsi": 53.28
     },
     {
-        "ticker": "5460.TWO",
-        "stock_id": "5460",
-        "name": "同協",
-        "close": 15.7,
-        "weekly_k": 27.36,
-        "weekly_d": 25.63,
-        "daily_rsi": 54.32
+        "ticker": "5432.TWO",
+        "stock_id": "5432",
+        "name": "新門",
+        "close": 154.0,
+        "weekly_k": 38.4,
+        "weekly_d": 34.14,
+        "daily_rsi": 59.55
     },
     {
         "ticker": "5529.TWO",
