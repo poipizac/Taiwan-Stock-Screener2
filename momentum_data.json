@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-26",
-    "data_date": "2026-12-26",
+    "scan_date": "2026-12-27",
+    "data_date": "2026-12-27",
     "empty_today": false,
     "data": [
         {
@@ -12,7 +12,7 @@
             "avg_vol_5d": 1173224.0,
             "yoy": "24.5%",
             "投信近3日買賣超(張)": 4.0,
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "3023.TW",
@@ -23,7 +23,18 @@
             "avg_vol_5d": 2536975.0,
             "yoy": "28.4%",
             "投信近3日買賣超(張)": 887.0,
-            "consecutive_days": 2
+            "consecutive_days": 3
+        },
+        {
+            "ticker": "5388.TW",
+            "stock_id": "5388",
+            "name": "中磊",
+            "price": 109.5,
+            "volume": 77184299,
+            "avg_vol_5d": 33842586.0,
+            "yoy": "48.0%",
+            "投信近3日買賣超(張)": 1193.0,
+            "consecutive_days": 1
         }
     ]
 }

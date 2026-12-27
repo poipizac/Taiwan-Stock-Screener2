@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-26",
-    "data_date": "2026-12-26",
+    "scan_date": "2026-12-27",
+    "data_date": "2026-12-27",
     "empty_today": false,
     "data": [
         {
@@ -15,7 +15,7 @@
             "yoy": -26.9,
             "mom": 24.34,
             "industry": "建材營造業",
-            "consecutive_days": 3
+            "consecutive_days": 4
         },
         {
             "ticker": "2849.TW",
@@ -29,7 +29,7 @@
             "yoy": 10.8,
             "mom": 31.15,
             "industry": "金融保險業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "3158.TWO",
@@ -43,7 +43,7 @@
             "yoy": 25.8,
             "mom": 20.24,
             "industry": "資訊服務業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "4106.TW",
@@ -57,7 +57,7 @@
             "yoy": 9.6,
             "mom": 2.98,
             "industry": "生技醫療業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "4198.TWO",
@@ -71,7 +71,7 @@
             "yoy": 29.8,
             "mom": 147.9,
             "industry": "生技醫療業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "4950.TWO",
@@ -85,7 +85,7 @@
             "yoy": 57.8,
             "mom": 15.13,
             "industry": "鋼鐵工業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "5212.TWO",
@@ -99,7 +99,7 @@
             "yoy": -15.6,
             "mom": 76.92,
             "industry": "資訊服務業",
-            "consecutive_days": 5
+            "consecutive_days": 6
         },
         {
             "ticker": "5388.TW",
@@ -113,7 +113,7 @@
             "yoy": 48.0,
             "mom": 56.43,
             "industry": "通信網路業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "6199.TWO",
@@ -127,7 +127,7 @@
             "yoy": 193.2,
             "mom": 9.2,
             "industry": "其他業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "6470.TWO",
@@ -141,7 +141,7 @@
             "yoy": -15.3,
             "mom": 29.23,
             "industry": "通信網路業",
-            "consecutive_days": 2
+            "consecutive_days": 3
         },
         {
             "ticker": "6865.TWO",
@@ -155,21 +155,7 @@
             "yoy": 0.0,
             "mom": 157.8,
             "industry": "數位雲端",
-            "consecutive_days": 5
-        },
-        {
-            "ticker": "6884.TWO",
-            "name": "海柏特",
-            "close": 38.3,
-            "sma200": 31.91,
-            "high120": 38.3,
-            "ratio": 1.02,
-            "pb": 2.17,
-            "eps": 1.96,
-            "yoy": 98.8,
-            "mom": 26.82,
-            "industry": "資訊服務業",
-            "consecutive_days": 2
+            "consecutive_days": 6
         },
         {
             "ticker": "6922.TWO",
@@ -183,7 +169,21 @@
             "yoy": 75.1,
             "mom": 43.78,
             "industry": "電腦及週邊設備業",
-            "consecutive_days": 2
+            "consecutive_days": 3
+        },
+        {
+            "ticker": "6884.TWO",
+            "name": "海柏特",
+            "close": 38.3,
+            "sma200": 31.91,
+            "high120": 38.3,
+            "ratio": 1.02,
+            "pb": 2.17,
+            "eps": 1.96,
+            "yoy": 98.8,
+            "mom": 26.82,
+            "industry": "資訊服務業",
+            "consecutive_days": 3
         },
         {
             "ticker": "6997.TWO",
@@ -197,7 +197,7 @@
             "yoy": 29.3,
             "mom": 26.06,
             "industry": "數位雲端",
-            "consecutive_days": 3
+            "consecutive_days": 4
         }
     ]
 }
