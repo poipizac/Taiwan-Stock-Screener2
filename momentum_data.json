@@ -1,39 +1,39 @@
 {
-    "scan_date": "2026-12-27",
-    "data_date": "2026-12-27",
+    "scan_date": "2026-12-28",
+    "data_date": "2026-12-28",
     "empty_today": false,
     "data": [
         {
-            "ticker": "2388.TW",
-            "stock_id": "2388",
-            "name": "威盛",
-            "price": 53.1,
-            "volume": 2968019,
-            "avg_vol_5d": 1173224.0,
-            "yoy": "24.5%",
-            "投信近3日買賣超(張)": 4.0,
-            "consecutive_days": 3
+            "ticker": "2397.TW",
+            "stock_id": "2397",
+            "name": "友通",
+            "price": 70.4,
+            "volume": 1609729,
+            "avg_vol_5d": 737902.0,
+            "yoy": "44.0%",
+            "投信近3日買賣超(張)": 1.0,
+            "consecutive_days": 1
         },
         {
-            "ticker": "3023.TW",
-            "stock_id": "3023",
-            "name": "信邦",
-            "price": 309.5,
-            "volume": 5920510,
-            "avg_vol_5d": 2536975.0,
-            "yoy": "28.4%",
-            "投信近3日買賣超(張)": 887.0,
-            "consecutive_days": 3
+            "ticker": "3680.TWO",
+            "stock_id": "3680",
+            "name": "家登",
+            "price": 418.0,
+            "volume": 2350698,
+            "avg_vol_5d": 669251.0,
+            "yoy": "62.9%",
+            "投信近3日買賣超(張)": 145.0,
+            "consecutive_days": 1
         },
         {
-            "ticker": "5388.TW",
-            "stock_id": "5388",
-            "name": "中磊",
-            "price": 109.5,
-            "volume": 77184299,
-            "avg_vol_5d": 33842586.0,
-            "yoy": "48.0%",
-            "投信近3日買賣超(張)": 1193.0,
+            "ticker": "4938.TW",
+            "stock_id": "4938",
+            "name": "和碩",
+            "price": 89.2,
+            "volume": 13826924,
+            "avg_vol_5d": 4605061.0,
+            "yoy": "50.9%",
+            "投信近3日買賣超(張)": 3881.9,
             "consecutive_days": 1
         }
     ]
