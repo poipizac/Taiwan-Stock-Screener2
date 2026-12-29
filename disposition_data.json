@@ -1,32 +1,12 @@
 {
-    "scan_date": "2026-12-28",
-    "data_date": "2026-12-28",
+    "scan_date": "2026-12-29",
+    "data_date": "2026-12-29",
     "error_msg": "",
     "data": [
         {
-            "ticker": "4198.TWO",
-            "name": "欣大健康",
-            "end_date": "116/01/05",
-            "close": 122.0,
-            "pb": 15.23,
-            "yoy": 29.8,
-            "mom": 156.3,
-            "industry": "生技醫療業"
-        },
-        {
-            "ticker": "5212.TWO",
-            "name": "凌網",
-            "end_date": "116/01/05",
-            "close": 78.9,
-            "pb": 4.61,
-            "yoy": -15.6,
-            "mom": 64.03,
-            "industry": "資訊服務業"
-        },
-        {
             "ticker": "3259.TWO",
             "name": "鑫創",
-            "end_date": "115/12/31",
+            "end_date": "116/01/06",
             "close": 13.35,
             "pb": 3.75,
             "yoy": -21.8,
@@ -34,13 +14,53 @@
             "industry": "半導體業"
         },
         {
+            "ticker": "3664.TWO",
+            "name": "安瑞-KY",
+            "end_date": "116/01/06",
+            "close": 8.5,
+            "pb": 4.98,
+            "yoy": 32.5,
+            "mom": 22.03,
+            "industry": "通信網路業"
+        },
+        {
+            "ticker": "4174.TWO",
+            "name": "浩鼎",
+            "end_date": "116/01/06",
+            "close": 176.0,
+            "pb": 18.57,
+            "yoy": -38.0,
+            "mom": 161.83,
+            "industry": "生技醫療業"
+        },
+        {
+            "ticker": "4198.TWO",
+            "name": "欣大健康",
+            "end_date": "116/01/05",
+            "close": 122.0,
+            "pb": 15.16,
+            "yoy": 29.8,
+            "mom": 155.25,
+            "industry": "生技醫療業"
+        },
+        {
+            "ticker": "5212.TWO",
+            "name": "凌網",
+            "end_date": "116/01/05",
+            "close": 78.9,
+            "pb": 4.7,
+            "yoy": -15.6,
+            "mom": 67.15,
+            "industry": "資訊服務業"
+        },
+        {
             "ticker": "7819.TWO",
             "name": "精誠金融(../../mainboard/listed/company-detail.html?code=7819)",
             "end_date": "115/12/31",
             "close": 54.3,
-            "pb": 2.35,
+            "pb": 2.57,
             "yoy": -50.8,
-            "mom": 81.61,
+            "mom": 99.33,
             "industry": "未知"
         },
         {
@@ -48,9 +68,9 @@
             "name": "易通展",
             "end_date": "115/12/30",
             "close": 26.25,
-            "pb": 2.16,
+            "pb": 2.1,
             "yoy": 2.3,
-            "mom": 79.18,
+            "mom": 74.06,
             "industry": "通信網路業"
         },
         {
@@ -58,49 +78,19 @@
             "name": "普鴻",
             "end_date": "115/12/29",
             "close": 189.5,
-            "pb": 7.35,
+            "pb": 8.07,
             "yoy": 16.9,
-            "mom": 123.47,
+            "mom": 145.28,
             "industry": "資訊服務業"
-        },
-        {
-            "ticker": "8272.TWO",
-            "name": "全景軟體",
-            "end_date": "115/12/28",
-            "close": 207.5,
-            "pb": 0,
-            "yoy": 0.0,
-            "mom": 152.74,
-            "industry": "資訊服務業"
-        },
-        {
-            "ticker": "8932.TWO",
-            "name": "智通*",
-            "end_date": "115/12/28",
-            "close": 28.65,
-            "pb": 2.42,
-            "yoy": 18.3,
-            "mom": -46.05,
-            "industry": "其他業"
         },
         {
             "ticker": "7717.TWO",
             "name": "萊德光電-KY",
             "end_date": "115/12/29",
             "close": 680.0,
-            "pb": 15.25,
+            "pb": 16.78,
             "yoy": 65.4,
-            "mom": 11.29,
-            "industry": "通信網路業"
-        },
-        {
-            "ticker": "3564.TWO",
-            "name": "其陽",
-            "end_date": "115/12/28",
-            "close": 64.7,
-            "pb": 2.57,
-            "yoy": 59.6,
-            "mom": 41.89,
+            "mom": 22.42,
             "industry": "通信網路業"
         }
     ]

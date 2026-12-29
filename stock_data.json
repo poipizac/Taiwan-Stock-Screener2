@@ -1,6 +1,6 @@
 {
-    "scan_date": "2026-12-28",
-    "data_date": "2026-12-28",
+    "scan_date": "2026-12-29",
+    "data_date": "2026-12-29",
     "empty_today": false,
     "data": [
         {
@@ -10,12 +10,12 @@
             "sma200": 40.26,
             "high120": 42.8,
             "ratio": 1.03,
-            "pb": 1.17,
+            "pb": 1.18,
             "eps": 3.23,
             "yoy": 31.5,
-            "mom": 6.6,
+            "mom": 7.1,
             "industry": "食品工業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "4153.TWO",
@@ -24,12 +24,12 @@
             "sma200": 31.03,
             "high120": 36.45,
             "ratio": 1.05,
-            "pb": 2.15,
+            "pb": 2.18,
             "eps": 1.95,
             "yoy": 26.1,
-            "mom": 17.77,
+            "mom": 19.55,
             "industry": "生技醫療業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "5353.TWO",
@@ -38,12 +38,12 @@
             "sma200": 27.2,
             "high120": 38.25,
             "ratio": 1.05,
-            "pb": 1.99,
+            "pb": 1.93,
             "eps": 1.72,
             "yoy": 11.7,
-            "mom": 57.73,
+            "mom": 52.58,
             "industry": "通信網路業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         },
         {
             "ticker": "6199.TWO",
@@ -52,12 +52,12 @@
             "sma200": 119.82,
             "high120": 190.5,
             "ratio": 1.55,
-            "pb": 7.11,
+            "pb": 7.12,
             "eps": 10.75,
             "yoy": 193.2,
-            "mom": 9.48,
+            "mom": 9.77,
             "industry": "其他業",
-            "consecutive_days": 4
+            "consecutive_days": 5
         },
         {
             "ticker": "6416.TW",
@@ -66,12 +66,12 @@
             "sma200": 99.79,
             "high120": 194.5,
             "ratio": 1.62,
-            "pb": 3.76,
+            "pb": 4.03,
             "eps": 6.78,
             "yoy": 76.6,
-            "mom": 83.49,
+            "mom": 96.7,
             "industry": "通信網路業",
-            "consecutive_days": 1
+            "consecutive_days": 2
         }
     ]
 }

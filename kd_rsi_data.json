@@ -99,13 +99,22 @@
         "daily_rsi": 59.57
     },
     {
-        "ticker": "4173.TWO",
-        "stock_id": "4173",
-        "name": "久裕",
-        "close": 18.45,
-        "weekly_k": 70.82,
-        "weekly_d": 69.98,
-        "daily_rsi": 57.77
+        "ticker": "4138.TWO",
+        "stock_id": "4138",
+        "name": "曜亞",
+        "close": 51.2,
+        "weekly_k": 34.47,
+        "weekly_d": 33.12,
+        "daily_rsi": 50.39
+    },
+    {
+        "ticker": "4188.TWO",
+        "stock_id": "4188",
+        "name": "安克",
+        "close": 11.7,
+        "weekly_k": 18.04,
+        "weekly_d": 17.73,
+        "daily_rsi": 52.64
     },
     {
         "ticker": "4558.TWO",
@@ -133,15 +142,6 @@
         "weekly_k": 35.56,
         "weekly_d": 27.69,
         "daily_rsi": 55.14
-    },
-    {
-        "ticker": "4938.TW",
-        "stock_id": "4938",
-        "name": "和碩",
-        "close": 89.2,
-        "weekly_k": 27.08,
-        "weekly_d": 23.04,
-        "daily_rsi": 58.63
     },
     {
         "ticker": "6560.TWO",
@@ -205,6 +205,15 @@
         "weekly_k": 31.54,
         "weekly_d": 29.64,
         "daily_rsi": 55.0
+    },
+    {
+        "ticker": "9917.TW",
+        "stock_id": "9917",
+        "name": "中保科",
+        "close": 106.0,
+        "weekly_k": 51.37,
+        "weekly_d": 48.9,
+        "daily_rsi": 53.35
     },
     {
         "ticker": "9945.TW",
